@@ -1,11 +1,11 @@
 {
   "metal": "XAU",
   "currency": "MYR",
-  "price_oz": 14696.5274,
-  "bid_oz": 14695.2552,
-  "ask_oz": 14697.9664,
-  "reference_oz": 14696.610799999999,
+  "price_oz": 14704.8335,
+  "bid_oz": 14699.9743,
+  "ask_oz": 14709.6928,
+  "reference_oz": 14704.83355,
   "reference_type": "mid",
-  "updated_at_utc": "2026-12-30T16:26:59.839763+00:00",
+  "updated_at_utc": "2026-12-30T22:21:42.346730+00:00",
   "source": "goldapi.io"
 }
